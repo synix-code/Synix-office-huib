@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Synix Office Hub | Reports</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script defer src="assets/js/app.js"></script>
+  </head>
+  <body>
+    <div class="site-shell">
+      <aside class="sidebar">
+        <h1>Synix Office Hub</h1>
+        <p>Office Management Suite</p>
+        <nav>
+          <a href="index.html">Dashboard</a>
+          <a href="attendance.html">Attendance</a>
+          <a href="operations.html">Arrival & Departure</a>
+          <a href="stock.html">Stock In/Out</a>
+          <a href="salary.html">Salary Chart</a>
+          <a class="active" href="reports.html">Reports</a>
+        </nav>
+      </aside>
+
+      <main class="content">
+        <header class="page-header">
+          <div>
+            <h2>Combined Reports</h2>
+            <p>Cross-module status with dummy highlights</p>
+          </div>
+          <span class="tag">Board Report</span>
+        </header>
+
+        <section class="grid metrics">
+          <article class="card metric-card">
+            <h3>Attendance Avg</h3>
+            <strong>91.4%</strong>
+            <p>Last 30 days</p>
+          </article>
+          <article class="card metric-card">
+            <h3>Late Arrivals</h3>
+            <strong>24</strong>
+            <p>Current month</p>
+          </article>
+          <article class="card metric-card">
+            <h3>Stock Out Events</h3>
+            <strong>58</strong>
+            <p>Current month</p>
+          </article>
+          <article class="card metric-card">
+            <h3>Net Salary Total</h3>
+            <strong>₹48.5L</strong>
+            <p>Current month</p>
+          </article>
+        </section>
+
+        <section class="card">
+          <div class="panel-head"><h3>Monthly Snapshot</h3></div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Module</th>
+                  <th>Key Metric</th>
+                  <th>Value</th>
+                  <th>Trend</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Attendance</td>
+                  <td>Average Presence</td>
+                  <td>91.4%</td>
+                  <td><span class="chip positive">+2.1%</span></td>
+                </tr>
+                <tr>
+                  <td>Operations</td>
+                  <td>On-Time Departure</td>
+                  <td>87.8%</td>
+                  <td><span class="chip warning">-0.8%</span></td>
+                </tr>
+                <tr>
+                  <td>Stock</td>
+                  <td>Healthy Inventory</td>
+                  <td>79.2%</td>
+                  <td><span class="chip positive">+3.0%</span></td>
+                </tr>
+                <tr>
+                  <td>Payroll</td>
+                  <td>Variance From Budget</td>
+                  <td>+1.4%</td>
+                  <td><span class="chip neutral">Stable</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

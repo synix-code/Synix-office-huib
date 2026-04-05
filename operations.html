@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Synix Office Hub | Arrival & Departure</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script defer src="assets/js/app.js"></script>
+  </head>
+  <body>
+    <div class="site-shell">
+      <aside class="sidebar">
+        <h1>Synix Office Hub</h1>
+        <p>Office Management Suite</p>
+        <nav>
+          <a href="index.html">Dashboard</a>
+          <a href="attendance.html">Attendance</a>
+          <a class="active" href="operations.html">Arrival & Departure</a>
+          <a href="stock.html">Stock In/Out</a>
+          <a href="salary.html">Salary Chart</a>
+          <a href="reports.html">Reports</a>
+        </nav>
+      </aside>
+
+      <main class="content">
+        <header class="page-header">
+          <div>
+            <h2>Arrival & Departure</h2>
+            <p>Track movement logs and shift punctuality</p>
+          </div>
+          <span class="tag">Auto Preview</span>
+        </header>
+
+        <section class="grid dashboard-panels">
+          <article class="card">
+            <div class="panel-head"><h3>Entry vs Exit Timing</h3></div>
+            <canvas id="arrivalDepartureChart"></canvas>
+          </article>
+          <article class="card">
+            <div class="panel-head"><h3>Late Arrival Count</h3></div>
+            <canvas id="lateChart"></canvas>
+          </article>
+        </section>
+
+        <section class="card">
+          <div class="panel-head">
+            <h3>Movement Log</h3>
+          </div>
+          <div class="table-wrap">
+            <table id="operationsTable">
+              <thead>
+                <tr>
+                  <th>Employee</th>
+                  <th>Date</th>
+                  <th>Arrival</th>
+                  <th>Departure</th>
+                  <th>Shift</th>
+                  <th>Remarks</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

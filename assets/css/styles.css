@@ -1,0 +1,260 @@
+:root {
+  --bg-main: #f3f7fb;
+  --bg-surface: rgba(255, 255, 255, 0.76);
+  --bg-sidebar: linear-gradient(180deg, #111827 0%, #1f2937 100%);
+  --primary: #0ea5e9;
+  --accent: #f97316;
+  --success: #16a34a;
+  --warning: #dc2626;
+  --text-main: #0f172a;
+  --text-soft: #5b6b84;
+  --border-soft: rgba(15, 23, 42, 0.08);
+  --shadow-soft: 0 15px 40px rgba(2, 6, 23, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background: radial-gradient(circle at 15% 15%, #e0f2fe 0%, transparent 35%),
+    radial-gradient(circle at 85% 0%, #fee2e2 0%, transparent 32%), var(--bg-main);
+  color: var(--text-main);
+  min-height: 100vh;
+}
+
+.site-shell {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  background: var(--bg-sidebar);
+  padding: 2rem 1.2rem;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.sidebar h1 {
+  font-family: "Space Grotesk", sans-serif;
+  color: #f8fafc;
+  font-size: 1.3rem;
+  margin-bottom: 0.35rem;
+}
+
+.sidebar p {
+  color: #94a3b8;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #d4dde9;
+  padding: 0.75rem 0.9rem;
+  border-radius: 0.8rem;
+  transition: all 0.22s ease;
+  border: 1px solid transparent;
+}
+
+.sidebar a:hover {
+  background: rgba(148, 163, 184, 0.15);
+  border-color: rgba(148, 163, 184, 0.35);
+}
+
+.sidebar a.active {
+  background: linear-gradient(135deg, #0ea5e9 0%, #f97316 100%);
+  color: #fff;
+  font-weight: 600;
+}
+
+.content {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.page-header h2 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.8rem;
+  margin-bottom: 0.3rem;
+}
+
+.page-header p {
+  color: var(--text-soft);
+}
+
+.tag {
+  background: rgba(14, 165, 233, 0.12);
+  color: #0369a1;
+  padding: 0.45rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  border: 1px solid rgba(14, 165, 233, 0.18);
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.metrics {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.dashboard-panels {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-soft);
+  box-shadow: var(--shadow-soft);
+  border-radius: 1rem;
+  padding: 1rem;
+  backdrop-filter: blur(10px);
+  animation: floatIn 0.45s ease both;
+}
+
+.metric-card h3 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-soft);
+}
+
+.metric-card strong {
+  display: block;
+  margin: 0.6rem 0 0.2rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.8rem;
+}
+
+.metric-card p {
+  color: var(--text-soft);
+  font-size: 0.9rem;
+}
+
+.panel-head {
+  margin-bottom: 0.7rem;
+}
+
+.panel-head h3 {
+  font-size: 1rem;
+}
+
+canvas {
+  width: 100% !important;
+  max-height: 300px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.8rem 0.5rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.23);
+  font-size: 0.9rem;
+}
+
+thead th {
+  color: #334155;
+  font-weight: 700;
+}
+
+tbody tr:hover {
+  background: rgba(14, 165, 233, 0.08);
+}
+
+.chip {
+  font-weight: 700;
+  font-size: 0.78rem;
+  border-radius: 999px;
+  padding: 0.22rem 0.56rem;
+}
+
+.chip.positive {
+  color: #166534;
+  background: rgba(22, 163, 74, 0.17);
+}
+
+.chip.warning {
+  color: #9f1239;
+  background: rgba(244, 63, 94, 0.16);
+}
+
+.chip.neutral {
+  color: #334155;
+  background: rgba(148, 163, 184, 0.22);
+}
+
+@keyframes floatIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1024px) {
+  .site-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: static;
+    height: auto;
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+  }
+
+  .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .content {
+    padding: 1rem;
+  }
+
+  .metrics,
+  .dashboard-panels {
+    grid-template-columns: 1fr;
+  }
+
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
